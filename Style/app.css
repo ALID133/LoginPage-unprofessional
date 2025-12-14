@@ -1,0 +1,146 @@
+@import url("reset.css");
+@import url("grid.css");
+@import url("font.css");
+
+/* Component */
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28rem;
+    height: 4rem;
+    background-color: #DAC0A3;
+    color: #000000;
+    border-radius: 5rem;
+    font-family: "inter black";
+}
+
+/* Rest CSS */
+
+a {
+    text-decoration: none;
+}
+
+/* App Css */
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-size: 1.6rem;
+    line-height: 1.5;
+    background-color: #102C57;
+    font-family: "Jockey One";
+}
+
+/* header */
+
+.header {
+    margin-top: 5px;
+}
+
+/*
+-------NAV 
+*/
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.web-ico {
+    font-size: 3.2rem;
+    color: #FFFFFF;
+}
+
+.nav-line {
+    display: inline-block;
+    width: 2.6rem;
+    height: .3rem;
+    background-color: #FFFFFF;
+    border-radius: 10rem;
+    margin-top: -1.2rem;
+    position: relative;
+}
+
+.nav-line::after {
+    content: '';
+    width: 2.2rem;
+    height: .3rem;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: -12px;
+    left: 0;
+    margin: auto 0;
+    border-radius: 10rem;
+    background-color: #FFFFFF;
+}
+
+/*
+-------Header Content
+*/
+.header-content {
+    margin-top: 3rem;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.header-img__wrapper {
+    width: 30rem;
+    margin: 0 auto;
+}
+
+.header-title {
+    margin-top: .5rem;
+    font-size: 3.6rem;
+    margin-bottom: 1.4rem;
+}
+
+.header-text {
+    font-size: 1.6rem;
+    width: 26rem;
+    margin: 0 auto 2.4rem;
+    font-family: "inter";
+}
+
+/*
+-------Login Layout
+*/
+
+.login-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 2rem auto;
+}
+
+.btn-log {
+    margin-bottom: 1.3rem;
+}
+
+/*
+-------Footer
+*/
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3rem;
+}
+
+.footer-text {
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+.footer-icon-wrapper {
+    display: flex;
+    gap: 1rem;
+}

@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "Jockey One";
+  src: url(../fonts/JockeyOne-Regular.ttf);
+}
+
+@font-face {
+  font-family: "inter";
+  src: url(../fonts/Inter_18pt-Medium.ttf);
+}
+
+@font-face {
+  font-family: "inter black";
+  src: url(../fonts/Inter_18pt-Black.ttf);
+}
+
+@font-face {
+  font-family: "inter semiBold";
+  src: url(../fonts/Inter_18pt-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: "inter thin";
+  src: url(../fonts/Inter_18pt-Thin.ttf);
+}

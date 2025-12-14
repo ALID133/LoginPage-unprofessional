@@ -1,0 +1,11 @@
+font:
+jockey One Regular 32 36
+&
+inter medium 16 text | & black 20 bottom-label  | & semi Bold 12 Rem-For | & mixed 12 Don't |
+_____________________________________________________________________________________________
+
+color:
+background : #102C57
+bottom : #000000
+text : #FFFFFF
+input : #DAC0A3

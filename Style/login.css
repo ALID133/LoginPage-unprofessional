@@ -1,0 +1,95 @@
+.header-content {
+    margin-top: 5rem;
+    text-align: left;
+}
+
+.header-text {
+    margin: -1rem 0 0;
+    width: auto;
+}
+
+.main {
+    /* width: 99%; */
+    margin-top: 5rem;
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.form {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.input-group {
+    /*position: relative;*/
+}
+
+form label[for=Uname], label[for=Pass] {
+    display: block;
+    color: #FFFFFF;
+    font-family: "inter black";
+    font-size: 1.7rem;
+    margin-bottom: 0.5rem;
+}
+
+form input[type=text], input[type=password] {
+    border-radius: 3rem;
+    width: 100%;
+    height: 5rem;
+    background: #DAC0A3;
+    background: linear-gradient(90deg, rgba(218, 192, 163, 1) 0%, rgba(252, 216, 179, 1) 100%);
+    border: none;
+    outline: none;
+    margin-bottom: 4rem;
+    color: #000000;
+    font-family: "inter black";
+}
+
+form label[for=Rmy] {
+    color: #FFFFFF;
+}
+
+.rmy-chek > div {
+    display: flex;
+}
+
+.rmy-chek {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "inter semiBold";
+    font-size: 1.2rem;
+    margin-bottom: 4rem;
+}
+
+.rmy-chek > a {
+    color: #FFFFFF;
+}
+
+form input[type=submit] {
+    width: 100%;
+    height: 5rem;
+    background-color: #DAC0A3;
+    border: none;
+    border-radius: 3rem;
+    font-size: 2rem;
+    font-family: "inter black";
+    margin-bottom: 2rem;
+}
+
+.dont-have {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    gap: 0.5rem;
+    font-family: "inter thin";
+}
+
+.dont-have > a {
+    color: #DAC0A3;
+}
